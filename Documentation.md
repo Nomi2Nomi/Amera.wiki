@@ -7,9 +7,13 @@ This project is an object-oriented application that simulates a clothing store. 
 ### 2. Project Structure
 
 The project consists of the following main classes:
+
  • product: Represents an individual clothing item.
+
  • user: Represents a customer.
+
  • cart: Represents the shopping cart and its functionality.
+
  • Main: Contains the entry point of the application and simulates the usage scenario.
 
 ### 3. Class Descriptions
