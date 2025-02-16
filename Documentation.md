@@ -8,33 +8,27 @@ This project is an object-oriented application that simulates a clothing store. 
 
 The project consists of the following main classes:
 
- • product: Represents an individual clothing item.
+ • `product`: Represents an individual clothing item.
 
- • user: Represents a customer.
+ • `user:` Represents a customer.
 
- • cart: Represents the shopping cart and its functionality.
+ • `cart:` Represents the shopping cart and its functionality.
 
- • Main: Contains the entry point of the application and simulates the usage scenario.
+ • `main:` Contains the entry point of the application and simulates the usage scenario.
 
 ### 3. Class Descriptions
 
 **3.1 Class: product**
+
   `Purpose:`
 Models a clothing product in the store.
-  `Attributes:`
-
- • id (int): Unique identifier for the product.
-
- • name (String): The product’s name.
-
- • category (String): Category to which the product belongs (e.g., Shoes).
-
- • price (String): Price of the product.
-
- • description (String): A short description of the product.
-
- • imageUrl (String): A URL string leading to the product image.
-
+  `Attributes:` 
+ • id (int): Unique identifier for the product. 
+ • name (String): The product’s name. 
+ • category (String): Category to which the product belongs (e.g., Shoes). 
+ • price (String): Price of the product. 
+ • description (String): A short description of the product. 
+ • imageUrl (String): A URL string leading to the product image. 
   `Methods:`
 
  • Constructor: Initializes all attributes.
