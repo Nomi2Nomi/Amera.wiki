@@ -19,18 +19,28 @@ The project consists of the following main classes:
 ### 3. Class Descriptions
 
 **3.1 Class: product**
- • Purpose:
+  `Purpose:`
 Models a clothing product in the store.
- • Attributes:
+  `Attributes:`
+
  • id (int): Unique identifier for the product.
+
  • name (String): The product’s name.
+
  • category (String): Category to which the product belongs (e.g., Shoes).
+
  • price (String): Price of the product.
+
  • description (String): A short description of the product.
+
  • imageUrl (String): A URL string leading to the product image.
- • Methods:
+
+  `Methods:`
+
  • Constructor: Initializes all attributes.
+
  • Getters: Methods to access each attribute.
+
  • toString(): Returns a string representation of the product details.
 
 **3.2 Class: user**
