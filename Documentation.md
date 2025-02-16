@@ -14,7 +14,7 @@ The project consists of the following main classes:
 
 ### 3. Class Descriptions
 
-3.1 Class: product
+**3.1 Class: product**
  • Purpose:
 Models a clothing product in the store.
  • Attributes:
@@ -29,7 +29,7 @@ Models a clothing product in the store.
  • Getters: Methods to access each attribute.
  • toString(): Returns a string representation of the product details.
 
-3.2 Class: user
+**3.2 Class: user**
  • Purpose:
 Represents a user or customer of the store.
  • Attributes:
@@ -44,7 +44,7 @@ Represents a user or customer of the store.
  • Getters: Methods to access each attribute.
  • getCart(): Returns the user’s shopping cart.
 
-3.3 Class: cart
+**3.3 Class: cart**
  • Purpose:
 Implements the shopping cart functionality.
  • Attributes:
@@ -58,7 +58,7 @@ Displays the list of products in the cart. If no products are present, informs t
  • removeProduct(int productId):
 Removes a product from the cart by its id and prints a notification.
 
-3.4 Class: Main
+**3.4 Class: Main**
  • Purpose:
 Serves as the entry point of the application. Demonstrates the usage of the classes.
  • Workflow:
@@ -73,12 +73,12 @@ Serves as the entry point of the application. Demonstrates the usage of the clas
  1. Compile the Classes:
 Ensure that all Java files (e.g., product.java, user.java, cart.java, and Main.java) are compiled. You can compile them using:
 
-javac *.java
+_javac *.java_
 
  2. Run the Main Class:
 Execute the compiled Main class:
 
-java Main
+_java Main_
 
  3. Expected Output:
 The application will print the product gallery, confirm the addition of products to the cart, display the cart contents, and confirm removal of a product then display the updated cart contents.
