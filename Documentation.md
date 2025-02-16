@@ -63,6 +63,7 @@ Implements the shopping cart functionality.
 
   `Attributes:`
 *   products (List<product>): A list keeping the products added to the cart.
+
   `Methods:`
 *   Constructor: Initializes the list of products.
 *   addProduct(product Product):
