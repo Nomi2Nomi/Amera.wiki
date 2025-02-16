@@ -22,6 +22,7 @@ The project consists of the following main classes:
 
   `Purpose:`
 Models a clothing product in the store.
+
   `Attributes:` 
 * id (int): Unique identifier for the product. 
 * name (String): The product’s name. 
@@ -29,13 +30,13 @@ Models a clothing product in the store.
 * price (String): Price of the product. 
 * description (String): A short description of the product. 
 * imageUrl (String): A URL string leading to the product image. 
+
   `Methods:`
+* Constructor: Initializes all attributes.
 
- • Constructor: Initializes all attributes.
+* Getters: Methods to access each attribute.
 
- • Getters: Methods to access each attribute.
-
- • toString(): Returns a string representation of the product details.
+* toString(): Returns a string representation of the product details.
 
 **3.2 Class: user**
  • Purpose:
