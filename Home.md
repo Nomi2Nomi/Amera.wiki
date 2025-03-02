@@ -1,1 +1,1 @@
-Welcome to the Lichi wiki!
+Welcome to the Amera wiki!
