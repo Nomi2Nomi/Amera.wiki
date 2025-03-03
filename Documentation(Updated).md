@@ -47,6 +47,7 @@ No changes in this milestone.
 **3.3 Class: cart (Updated)**
 
 `New Feature: `
+
 Now integrates with a database, allowing products to be added, displayed, and removed from the cart.
 
 `Changes:`
